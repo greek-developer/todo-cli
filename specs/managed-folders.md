@@ -27,7 +27,7 @@ Folder names are unique; adding a second folder with a name already in use is re
 
 ## Open
 
-- [ ] renew passport #admin @life {due: 2026-10-15} {pri: A} {id: 23ph-s8z5}
+- [x] renew passport #admin @life {due: 2026-10-15} {pri: A} {done: 2026-11-04 16:37} {id: 23ph-s8z5}
 
 ## Done
 
